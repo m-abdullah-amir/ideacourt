@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Secrets: never commit real environment files
+.env
+.env.*
+!.env.example
+
+# PDFs stay local (the project brief PDF contains private keys)
+*.pdf
+
+# Vercel CLI link folder
+.vercel/
+
+# Logs and OS noise
+*.log
+.DS_Store
+Thumbs.db
+
+# Office lock files (a deck that is open in PowerPoint)
+~$*

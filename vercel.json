@@ -1,0 +1,6 @@
+{
+  "framework": "express",
+  "functions": {
+    "server.js": { "maxDuration": 300, "includeFiles": "views/**" }
+  }
+}

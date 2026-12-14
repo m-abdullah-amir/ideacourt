@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} · IdeaCourt</title>
+  <meta name="description" content="Put your idea on trial: an Advocate argues for it, a Skeptic argues against it, and a Judge scores it out of 100.">
+  <meta name="theme-color" content="#121b27">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23121b27'/%3E%3Cpath d='M9 27V15a7 7 0 0 1 14 0v12' fill='none' stroke='%23e2b45a' stroke-width='3.5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body class="page-{{page}}">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="top">
+    <header class="topbar wrap">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span>Idea<b>Court</b></span></a>
+      <nav aria-label="Main">
+        <a href="/#how">How it works</a>
+        <a href="/#recent">Verdicts</a>
+        <a href="/api/cases">API</a>
+      </nav>
+    </header>
+  </div>
+
+  <main id="main">
+    <div class="band">{{masthead}}</div>
+    <div class="content wrap">{{content}}</div>
+  </main>
+
+  <footer class="footer wrap">
+    <p>IdeaCourt · HTML, CSS and JavaScript in the browser, Node and Express on the server.</p>
+    <p class="rendered">This page was rendered on the server at {{renderedAt}} in {{renderMs}} ms.</p>
+  </footer>
+</body>
+</html>

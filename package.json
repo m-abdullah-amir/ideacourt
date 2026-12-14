@@ -1,0 +1,21 @@
+{
+  "name": "ideacourt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IdeaCourt: an Advocate and a Skeptic debate your idea live, then a Judge scores it out of 100.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
+    "unpdf": "^3.1.0"
+  }
+}
